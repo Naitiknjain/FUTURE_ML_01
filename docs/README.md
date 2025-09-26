@@ -95,6 +95,6 @@ The model provides a reliable monthly sales forecast for decision-making.
 
 - *Internship Program* : Future Interns – Machine Learning Track
 
-- *Candidate ID (CIN)* : FIT/AUG25/ML2279
+- *Candidate ID (CIN)* : FIT/AUG25/ML2352
 
 - *Task* : AI-Powered Sales Forecasting Dashboard (Task 1)
